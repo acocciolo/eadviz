@@ -1,0 +1,6 @@
+{
+  "name": "EAD Archive Visualizer",
+  "description": "A web application to visualize EAD XML files as boxes on shelves. Input a Google Spreadsheet (CSV export) URL with links to EAD XML files. The app parses these files and displays archival boxes, color-coded by collection, on virtual shelves. Click on a box to see its contents.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
